@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orage_activitymain_button">#FF6A4D</color>
+
+    <color name="purple1">#F55F98</color>
+
+    <color name="purple2">#FF297E</color>
+
+    <color name="orange_light1">#FCA797</color>
+
+    <color name="orange_dark1">#540000</color>
+
+    <color name="red1">#DC143C</color>
+
+    <color name="red2">#FF3030</color>
+
+    <color name="red3">#F7CAC9</color>
+
+    <color name="light_green">#F2FFF2</color>
+
+    <color name="light_yellow">#FFFFD4</color>
+
+    <color name="light_red">#FFEBEB</color>
+
+    <color name="gray1">#737578</color>
+
+    <color name="light_orange">#FFF1ED</color>
+
+</resources>

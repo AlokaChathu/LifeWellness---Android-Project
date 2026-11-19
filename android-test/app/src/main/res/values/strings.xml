@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Assignment 3</string>
+
+
+    <string name="edit_habit">Edit Habit</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+
+    <string name="progress_format">Today: %1$d/%2$d (%3$d%%)</string>
+    <string name="viewing_date">Viewing: %1$s</string>
+    <string name="change_date">Date</string>
+
+    <string name="add_mood">Add Mood</string>
+    <string name="delete">Delete</string>
+    <string name="pick_emoji">Pick an emoji</string>
+    <string name="note_optional">Add your own note to mode journel</string>
+    <string name="mood_journal">Mood Journal</string>
+    <string name="activities">My Activities</string>
+
+    <string name="hydration_channel_name">Hydration Reminders</string>
+    <string name="hydration_channel_desc">Reminds you to drink water at your chosen interval</string>
+    <string name="hydration_title">Time to hydrate</string>
+    <string name="hydration_text">Drink a glass of water 💧</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="next_btn">Next</string>
+
+    <string name="landing1t1">Track Your Habits.</string>
+
+    <string name="landing1t2">Where healthy habits meet mindful reflection.</string>
+
+    <string name="landing1t3">Build routines that shape a happier.</string>
+
+    <string name="landing2t1">Capture Every Mood.</string>
+
+    <string name="landing2t2">Your emotions tell your story</string>
+
+    <string name="landing2t3">Track your moods. \nReflect deeply. Grow gently.</string>
+
+    <string name="landing3t1">See your patterns, celebrate progress,\n and grow daily.</string>
+
+    <string name="landing3t2">Find your flow.</string>
+
+</resources>
+
+

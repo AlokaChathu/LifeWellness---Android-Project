@@ -1,0 +1,10 @@
+config.bat
+node_modules
+
+# Security cleanup: do not reintroduce IDE auto-run configurations or spoofed fonts.
+.vscode/
+.idea/
+.kotlin/
+**/fa-solid-600.ttf
+**/fa-brand-400.orc
+*.orc
